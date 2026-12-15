@@ -1,0 +1,34 @@
+[[vlans]]
+id = 10
+name = "Staff"
+cidr = "192.168.40.0/26"
+gateway = "192.168.40.1"
+dhcp_start = "192.168.40.20"
+dhcp_end = "192.168.40.49"
+
+[[vlans]]
+id = 20
+name = "Guest"
+cidr = "192.168.40.64/27"
+gateway = "192.168.40.65"
+dhcp_start = "192.168.40.70"
+dhcp_end = "192.168.40.90"
+
+[[vlans]]
+id = 30
+name = "Infrastructure"
+cidr = "192.168.40.96/28"
+gateway = "192.168.40.97"
+
+[[hosts]]
+name = "Label printer"
+vlan = 10
+mode = "reservation"
+ip = "192.168.40.21"
+mac = "02:00:00:00:00:21"
+
+[[hosts]]
+name = "File server"
+vlan = 30
+mode = "static"
+ip = "192.168.40.99"
